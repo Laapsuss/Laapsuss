@@ -10,9 +10,13 @@ I build and run complete products with AI coding agents: I write the specs and t
 **Also** — Velaris, a cross-platform VPN: Flutter app, native Swift iOS Network Extension, FastAPI/PostgreSQL control plane and Xray-based infrastructure (pre-launch, private beta).
 → **[Velaris engineering case study](https://github.com/Laapsuss/velaris-engineering-case-study)**
 
-**Before** — GENinCode, predictive genetics (HealthTech), July 2022 – October 2026.
-- QA Automation Engineer, AI & internal tooling: built a Claude + Azure DevOps test platform that generates structured test cases, keeps execution history and produces auditable documentation, used in an FDA submission; browser-based Playwright execution with retries and AI-assisted repair.
-- QA Automation Engineer: built a Selenium/pytest end-to-end framework and CI pipelines.
+**Also** — [Dossina](https://dossina.com), a CRM with a multilingual client portal. In launch, with no real clients yet.
+
+**Open source** — [Jarvis](https://github.com/Laapsuss/jarvis-agent), a personal assistant agent that runs on Hermes Agent (Nous Research) or offline. My part is the layer around the model: validated memory, human approval for sensitive actions, prompt-injection defences, tracing, and an 82-case eval suite that gates CI. Synthetic data, no production users.
+
+**Before** — GENinCode, predictive genetics (HealthTech). AI Platform & Internal Tooling, Jul 2022 – Oct 2026.
+- Built an LLM agent platform for regulated HealthTech — outputs used in FDA submission documentation, ~80% less manual effort, running fully automatically for non-technical teams.
+- Agent orchestration with structured-output validation, evals and audit trails; browser execution with self-healing as the platform's foundation.
 
 **What I work with**
 
